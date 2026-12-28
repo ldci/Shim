@@ -1,0 +1,4 @@
+/Users/fjouen/Programmation/Red_ARM/code/Shim/build/CMakeFiles/opencv5c.dir
+/Users/fjouen/Programmation/Red_ARM/code/Shim/build/CMakeFiles/test_shim.dir
+/Users/fjouen/Programmation/Red_ARM/code/Shim/build/CMakeFiles/edit_cache.dir
+/Users/fjouen/Programmation/Red_ARM/code/Shim/build/CMakeFiles/rebuild_cache.dir
